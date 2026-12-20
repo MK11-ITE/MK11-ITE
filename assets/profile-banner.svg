@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+  <title id="title">Mehyar Khuder — MK11</title>
+  <desc id="desc">A dark graphite and burgundy developer profile banner with subtle technical grid lines, a map-like node path, and a geometric MK11 circular emblem.</desc>
+  <defs>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#56636B" stroke-opacity=".16" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="shade" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E1116"/>
+      <stop offset="1" stop-color="#171B21"/>
+    </linearGradient>
+    <clipPath id="emblemDisc">
+      <circle cx="1045" cy="190" r="72"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="330" rx="22" fill="url(#shade)"/>
+  <rect width="1200" height="330" rx="22" fill="url(#grid)"/>
+  <path d="M0 0H14V330H0Z" fill="#6B2438"/>
+  <path d="M760 330L960 130L1200 130" fill="none" stroke="#6B2438" stroke-opacity=".52" stroke-width="2"/>
+  <path d="M820 330L1018 132L1200 132" fill="none" stroke="#BC9CA5" stroke-opacity=".35" stroke-width="1" stroke-dasharray="5 9"/>
+  <g fill="#6B2438" stroke="#BC9CA5" stroke-width="2">
+    <circle cx="880" cy="210" r="7"/>
+    <circle cx="1002" cy="88" r="7"/>
+    <circle cx="1114" cy="88" r="7"/>
+  </g>
+  <g id="mk11-emblem">
+    <circle cx="1045" cy="190" r="103" fill="none" stroke="#56636B" stroke-opacity=".55" stroke-width="1" stroke-dasharray="3 8"/>
+    <circle cx="1045" cy="190" r="87" fill="none" stroke="#56636B" stroke-opacity=".4" stroke-width="1"/>
+    <path d="M966.2 153.2A87 87 0 0 1 1015.3 108.3" fill="none" stroke="#6B2438" stroke-width="3"/>
+    <g fill="none" stroke="#BC9CA5" stroke-opacity=".55" stroke-width="1.5">
+      <path d="M947 190H967"/>
+      <path d="M1123 190H1143"/>
+      <path d="M1045 92V112"/>
+      <path d="M1045 268V288"/>
+    </g>
+    <circle cx="1045" cy="190" r="72" fill="#0F1217"/>
+    <rect x="973" y="118" width="144" height="144" fill="url(#grid)" clip-path="url(#emblemDisc)"/>
+    <circle cx="1045" cy="190" r="72" fill="none" stroke="#7C8891" stroke-opacity=".65" stroke-width="1.5"/>
+    <g fill="none" stroke="#F4F1F2" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="bevel">
+      <path d="M992 211V161L1008 201L1024 161V211"/>
+      <path d="M1040 161V211M1069 161L1040 188L1070 211"/>
+    </g>
+    <g fill="none" stroke="#BC9CA5" stroke-width="6.5" stroke-linecap="butt" stroke-linejoin="bevel">
+      <path d="M1078 170L1084 164V211"/>
+      <path d="M1091 170L1097 164V211"/>
+    </g>
+    <rect x="1028" y="224" width="34" height="3" rx="1.5" fill="#6B2438"/>
+  </g>
+  <text x="72" y="94" fill="#BC9CA5" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5">INFORMATICS ENGINEERING · AI TRACK</text>
+  <text x="68" y="177" fill="#F4F1F2" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="700" letter-spacing="1">MEHYAR KHUDER</text>
+  <rect x="72" y="208" width="76" height="4" rx="2" fill="#6B2438"/>
+  <text x="72" y="255" fill="#D4D4D8" font-family="Arial, Helvetica, sans-serif" font-size="23" letter-spacing="2">FLUTTER  /  SOFTWARE  /  PROBLEM SOLVING</text>
+</svg>
